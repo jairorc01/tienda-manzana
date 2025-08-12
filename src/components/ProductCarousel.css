@@ -1,0 +1,15 @@
+.custom-carousel {
+  max-height: 80vh;
+  overflow: hidden;
+}
+
+.carousel-img {
+  height: 80vh;
+  object-fit: cover;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 0px 2px 10px rgba(0, 0, 0, 0.6);
+}
