@@ -35,7 +35,7 @@ export default function ProductCarousel() {
       id="productCarousel"
       className="carousel slide carousel-fade mb-5 custom-carousel"
       data-bs-ride="carousel"
-      data-bs-interval="3000"
+      data-bs-interval="5000"
       data-bs-pause="false"
     >
       <div className="carousel-indicators">
